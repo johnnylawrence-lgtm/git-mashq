@@ -1,2 +1,6 @@
-# git-mashq
-PyCharmda Git va GitHub amaliyoti
+# Git mashq
+
+Bu loyiha orqali Python faylimni GitHubga yuborishni o‘rganaman.
+
+- Muharrir: PyCharm
+- Til: Python
