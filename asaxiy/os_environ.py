@@ -1,0 +1,3 @@
+import os
+
+os.environ['DATABASE_URL'] = 'postgresql+psycopg://postgres:root@localhost:5432/postgres'
